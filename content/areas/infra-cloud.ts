@@ -1,0 +1,3873 @@
+import type { Area } from '@/content/types';
+
+export const infraCloud: Area = {
+  slug: 'infra-cloud',
+  nome: 'Infraestrutura, Cloud & DevOps',
+  descricao:
+    'Provisionamento, automação, cloud computing e confiabilidade de sistemas em escala.',
+  icone: 'server',
+  carreiras: [
+    // --- devops ---
+    {
+      slug: 'devops',
+      nome: 'Engenheiro DevOps',
+      resumo:
+        'Automatiza pipelines de entrega e operações, unindo desenvolvimento e infraestrutura.',
+      demanda: 'alta',
+      faixaSalarialBR: 'R$ 6.000 – R$ 25.000',
+      salarioBR: {
+        junior: 'R$ 6.000 – R$ 9.000',
+        pleno: 'R$ 9.000 – R$ 16.000',
+        senior: 'R$ 16.000 – R$ 25.000',
+        fonte: 'Glassdoor, LinkedIn Salary, pesquisa Techguide 2025',
+        atualizadoEm: '2025-01',
+        observacao:
+          'Salários mais altos em empresas de produto e fintechs. Remoto internacional pode ultrapassar R$ 35.000.',
+      },
+      linksVagas: [
+        {
+          plataforma: 'LinkedIn',
+          url: 'https://www.linkedin.com/jobs/search/?keywords=engenheiro+devops&location=Brasil',
+        },
+        {
+          plataforma: 'Gupy',
+          url: 'https://portal.gupy.io/job-search/term=devops',
+        },
+        {
+          plataforma: 'Programathor',
+          url: 'https://programathor.com.br/jobs-devops',
+        },
+        {
+          plataforma: 'Glassdoor',
+          url: 'https://www.glassdoor.com.br/Vagas/brasil-engenheiro-devops-vagas-SRCH_IL.0,6_IN36_KO7,24.htm',
+        },
+      ],
+      tempoEstimado: {
+        total: '18 a 30 meses',
+        porFase: {
+          iniciante: '6 a 8 meses',
+          intermediario: '6 a 10 meses',
+          avancado: '6 a 12 meses',
+        },
+      },
+      faq: [
+        {
+          pergunta: 'Preciso saber programar para ser DevOps?',
+          resposta:
+            'Sim, no mínimo em nível intermediário. Python e Bash são essenciais para automação. Não é necessário desenvolver aplicações completas, mas entender código é indispensável para escrever pipelines, scripts e infraestrutura como código.',
+        },
+        {
+          pergunta: 'DevOps é cargo ou cultura?',
+          resposta:
+            'É os dois. "DevOps" nasceu como movimento cultural de colaboração entre dev e ops, mas o mercado brasileiro consolidou "Engenheiro DevOps" como cargo com responsabilidades claras: CI/CD, containers, cloud e automação.',
+        },
+        {
+          pergunta: 'Qual cloud devo aprender primeiro: AWS, Azure ou GCP?',
+          resposta:
+            'AWS tem a maior fatia de mercado no Brasil e mais vagas. Comece por ela. Depois que entender os conceitos, migrar para Azure ou GCP fica mais fácil, pois os fundamentos são compartilhados.',
+        },
+        {
+          pergunta: 'Kubernetes é obrigatório para um DevOps?',
+          resposta:
+            'Na prática, sim para a maioria das vagas pleno/sênior. Mesmo empresas que não usam K8s diretamente costumam usar serviços gerenciados (EKS, AKS, GKE). Entender os conceitos de orquestração é fundamental.',
+        },
+        {
+          pergunta: 'Quais certificações têm mais peso no mercado brasileiro?',
+          resposta:
+            'AWS Certified DevOps Engineer Professional, CKA (Kubernetes) e HashiCorp Terraform Associate são as mais valorizadas. Para quem usa Azure, o AZ-400 também tem boa aceitação.',
+        },
+        {
+          pergunta: 'É possível migrar de desenvolvedor para DevOps?',
+          resposta:
+            'Sim, e é um dos caminhos mais comuns. Desenvolvedores já têm a base de versionamento, CI/CD e automação. O foco da transição deve ser em Linux, containers, cloud e IaC (Terraform/Ansible).',
+        },
+        {
+          pergunta: 'DevOps e SRE são a mesma coisa?',
+          resposta:
+            'Não exatamente. DevOps foca no ciclo de entrega de software (pipelines, automação). SRE foca em confiabilidade e disponibilidade de sistemas em produção (SLOs, error budgets, on-call). Há sobreposição, mas são perfis distintos.',
+        },
+        {
+          pergunta: 'Quanto tempo leva para conseguir a primeira vaga de DevOps?',
+          resposta:
+            'Com dedicação de 6 a 8 horas semanais, geralmente entre 12 e 18 meses a partir do zero. Quem já tem base em Linux ou desenvolvimento pode encurtar para 8 a 12 meses.',
+        },
+      ],
+      roadmap: [
+        {
+          id: 'dv-linux',
+          titulo: 'Linux e linha de comando',
+          descricao:
+            'Navegação, permissões, processos, redes, shell scripting (bash) e administração básica.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'LINUXtips — Descomplicando o Linux (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Bóson Treinamentos — Linux completo (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/playlist?list=PLucm8g_ezqNqkPFCU2rK4BnGCQ_6vCFSh',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'The Linux Command Line — livro gratuito online',
+              url: 'https://linuxcommand.org/tlcl.php',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'OverTheWire: Bandit — laboratório Linux gamificado',
+              url: 'https://overthewire.org/wargames/bandit/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Linux — guia completo (Viva o Linux, PT-BR)',
+              url: 'https://www.vivaolinux.com.br/linux/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Linux Journey — guia interativo e gratuito',
+              url: 'https://linuxjourney.com/',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'dv-git',
+          titulo: 'Git e versionamento',
+          descricao:
+            'Fluxos Git (GitFlow, trunk-based), branching strategies, pull requests, code review e monorepos.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Curso de Git e GitHub — Curso em Vídeo (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/playlist?list=PLHz_AreHm4dm7ZULPAmadvNhH6vk9oNZA',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Pro Git — livro oficial gratuito em PT-BR',
+              url: 'https://git-scm.com/book/pt-br/v2',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Learn Git Branching — laboratório interativo gratuito',
+              url: 'https://learngitbranching.js.org/?locale=pt_BR',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Rocketseat — Git e GitHub do zero (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@rocketseat',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'dv-redes',
+          titulo: 'Fundamentos de redes e protocolos',
+          descricao:
+            'TCP/IP, DNS, HTTP/HTTPS, load balancers, proxies reversos, TLS/SSL e firewalls básicos.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Redes de Computadores — Bóson Treinamentos (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/playlist?list=PLucm8g_ezqNpGh95n-OdEk06ity7YYfvU',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Computer Networking: A Top-Down Approach — slides gratuitos',
+              url: 'https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'nginx — documentação e guia de configuração',
+              url: 'https://nginx.org/en/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'How DNS Works — comic strip explicativo (gratuito)',
+              url: 'https://howdns.works/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'dv-docker',
+          titulo: 'Docker e contêineres',
+          descricao:
+            'Imagens, containers, volumes, redes, Docker Compose, registry e boas práticas de Dockerfile.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Fabrício Veronez — Docker do zero (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@fabricioveronez',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Full Cycle — Docker para iniciantes (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Play with Docker — laboratório online gratuito',
+              url: 'https://labs.play-with-docker.com/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Docker — documentação oficial',
+              url: 'https://docs.docker.com/get-started/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'DIO — Docker Fundamentals (PT-BR)',
+              url: 'https://www.dio.me/courses/docker-fundamentals',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'dv-cloud-basico',
+          titulo: 'Cloud computing (AWS/Azure/GCP)',
+          descricao:
+            'Conceitos IaaS/PaaS/SaaS, compute (EC2/VMs), storage (S3/Blob), networking (VPC), IAM e billing.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'AWS Cloud Practitioner Essentials — curso gratuito oficial',
+              url: 'https://explore.skillbuilder.aws/learn/course/134/aws-cloud-practitioner-essentials',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Microsoft Azure Fundamentals (AZ-900) — Microsoft Learn PT-BR',
+              url: 'https://learn.microsoft.com/pt-br/training/paths/az-900-describe-cloud-concepts/',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'LINUXtips — AWS do Zero (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'AWS Free Tier — conta gratuita para praticar',
+              url: 'https://aws.amazon.com/free/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'dv-scripting',
+          titulo: 'Scripting e automação (Python/Bash)',
+          descricao:
+            'Bash avançado, Python para automação de infraestrutura, AWS SDK (boto3) e scripts de deployment.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Python para DevOps — Full Cycle (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Automate the Boring Stuff with Python — livro gratuito online',
+              url: 'https://automatetheboringstuff.com/',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Shell Scripting Tutorial — gratuito',
+              url: 'https://www.shellscript.sh/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Python boto3 — documentação AWS SDK',
+              url: 'https://boto3.amazonaws.com/v1/documentation/api/latest/index.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'dv-cicd',
+          titulo: 'CI/CD',
+          descricao:
+            'GitHub Actions, GitLab CI ou Jenkins: pipelines de build, test e deploy automatizados.',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'GitHub Actions — documentação oficial PT-BR',
+              url: 'https://docs.github.com/pt/actions',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Full Cycle — CI/CD na prática com GitHub Actions (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'GitLab CI/CD — documentação gratuita',
+              url: 'https://docs.gitlab.com/ee/ci/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'CI/CD conceitos — Atlassian (PT-BR)',
+              url: 'https://www.atlassian.com/br/continuous-delivery/continuous-integration',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Alura — CI/CD com GitHub Actions (curso pago)',
+              url: 'https://www.alura.com.br/curso-online-github-actions-o-essencial',
+              tipo: 'curso',
+              gratuito: false,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Jenkins — documentação e tutoriais oficiais',
+              url: 'https://www.jenkins.io/doc/tutorials/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'dv-kubernetes',
+          titulo: 'Kubernetes',
+          descricao:
+            'Pods, deployments, services, ingress, ConfigMaps, Secrets, Helm e gestão de clusters.',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Descomplicando o Kubernetes — LINUXtips (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Killercoda — laboratório K8s gratuito no browser',
+              url: 'https://killercoda.com/kubernetes',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Kubernetes — documentação oficial PT-BR',
+              url: 'https://kubernetes.io/pt-br/docs/home/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Full Cycle — Kubernetes do zero (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Helm — documentação oficial',
+              url: 'https://helm.sh/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Play with Kubernetes — laboratório online gratuito',
+              url: 'https://labs.play-with-k8s.com/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'dv-iac',
+          titulo: 'Infrastructure as Code (IaC)',
+          descricao:
+            'Terraform para provisionamento; Ansible para configuração. GitOps com ArgoCD.',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'HashiCorp Learn — Terraform tutoriais gratuitos',
+              url: 'https://developer.hashicorp.com/terraform/tutorials',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'LINUXtips — Terraform do zero (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Ansible — documentação oficial',
+              url: 'https://docs.ansible.com/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'ArgoCD — documentação e getting started',
+              url: 'https://argo-cd.readthedocs.io/en/stable/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Terraform — documentação oficial',
+              url: 'https://developer.hashicorp.com/terraform/docs',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Full Cycle — GitOps e ArgoCD (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'dv-monitoramento',
+          titulo: 'Monitoramento e alertas',
+          descricao:
+            'Prometheus, Grafana, AlertManager, Datadog e AWS CloudWatch para monitorar pipelines e infra.',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Prometheus — documentação oficial',
+              url: 'https://prometheus.io/docs/introduction/overview/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Grafana — tutoriais gratuitos',
+              url: 'https://grafana.com/tutorials/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'LINUXtips — Prometheus e Grafana (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Grafana Play — ambiente de demonstração gratuito',
+              url: 'https://play.grafana.org/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'AWS CloudWatch — documentação PT-BR',
+              url: 'https://docs.aws.amazon.com/pt_br/AmazonCloudWatch/latest/monitoring/WhatIsCloudWatch.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'dv-seguranca-devsecops',
+          titulo: 'DevSecOps e segurança no pipeline',
+          descricao:
+            'SAST, DAST, análise de dependências (Snyk, Trivy), secrets management, OWASP e supply chain security.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'Snyk — plataforma de segurança (plano gratuito)',
+              url: 'https://snyk.io/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Trivy — scanner de vulnerabilidades (documentação)',
+              url: 'https://trivy.dev/latest/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'OWASP DevSecOps Guideline',
+              url: 'https://owasp.org/www-project-devsecops-guideline/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'LINUXtips — DevSecOps na prática (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'HashiCorp Vault — secrets management (tutoriais)',
+              url: 'https://developer.hashicorp.com/vault/tutorials',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'dv-observabilidade',
+          titulo: 'Observabilidade avançada',
+          descricao:
+            'Métricas, logs (ELK Stack / Loki) e tracing distribuído (Jaeger, OpenTelemetry). Os três pilares da observabilidade.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'OpenTelemetry — documentação oficial',
+              url: 'https://opentelemetry.io/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Elastic Stack (ELK) — getting started gratuito',
+              url: 'https://www.elastic.co/guide/en/elastic-stack-get-started/current/get-started-elastic-stack.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Full Cycle — Observabilidade com OpenTelemetry (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Grafana Loki — getting started',
+              url: 'https://grafana.com/docs/loki/latest/get-started/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Jaeger — distributed tracing (documentação)',
+              url: 'https://www.jaegertracing.io/docs/latest/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'dv-finops-custo',
+          titulo: 'FinOps e otimização de custos',
+          descricao:
+            'AWS Cost Explorer, reserved instances, spot instances, rightsizing e cultura FinOps.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'FinOps Foundation — o que é FinOps (gratuito)',
+              url: 'https://www.finops.org/introduction/what-is-finops/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'AWS Cost Explorer — guia de otimização PT-BR',
+              url: 'https://docs.aws.amazon.com/pt_br/cost-management/latest/userguide/ce-what-is.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Infracost — estimativa de custo de IaC (open-source)',
+              url: 'https://www.infracost.io/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Azure Cost Management — documentação PT-BR',
+              url: 'https://learn.microsoft.com/pt-br/azure/cost-management-billing/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'dv-plataforma-avancada',
+          titulo: 'Service mesh e redes avançadas',
+          descricao:
+            'Istio, Linkerd, service mesh, mTLS entre serviços, traffic management e observabilidade de rede.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'Istio — documentação oficial',
+              url: 'https://istio.io/latest/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Full Cycle — Service Mesh com Istio (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Killercoda — Istio labs gratuitos',
+              url: 'https://killercoda.com/istio',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Linkerd — getting started (documentação)',
+              url: 'https://linkerd.io/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+      ],
+      certificacoes: [
+        {
+          nome: 'AWS Certified DevOps Engineer – Professional',
+          provedor: 'AWS',
+          nivel: 'profissional',
+          formato: 'prova',
+          custoUSD: 300,
+          url: 'https://aws.amazon.com/pt/certification/certified-devops-engineer-professional/',
+          etapa: 'especializacao',
+          observacao: 'Exige experiência prévia com AWS. Recomendada após o Associate.',
+        },
+        {
+          nome: 'Certified Kubernetes Administrator (CKA)',
+          provedor: 'CNCF / Linux Foundation',
+          nivel: 'profissional',
+          formato: 'prova',
+          custoUSD: 395,
+          url: 'https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/',
+          etapa: 'ferramentas',
+          observacao: 'Prova prática no terminal. Muito valorizada pelo mercado.',
+        },
+        {
+          nome: 'HashiCorp Certified: Terraform Associate',
+          provedor: 'HashiCorp',
+          nivel: 'associate',
+          formato: 'prova',
+          custoUSD: 70,
+          url: 'https://www.hashicorp.com/certifications/terraform-associate',
+          etapa: 'ferramentas',
+          observacao: 'Certificação acessível, excelente custo-benefício para iniciantes em IaC.',
+        },
+        {
+          nome: 'Azure DevOps Engineer Expert (AZ-400)',
+          provedor: 'Microsoft',
+          nivel: 'expert',
+          formato: 'prova',
+          custoUSD: 165,
+          url: 'https://learn.microsoft.com/pt-br/credentials/certifications/devops-engineer/',
+          etapa: 'especializacao',
+          observacao: 'Exige AZ-104 ou AZ-204 como pré-requisito.',
+        },
+        {
+          nome: 'GitHub Actions',
+          provedor: 'GitHub',
+          nivel: 'associate',
+          formato: 'prova',
+          custoUSD: 99,
+          url: 'https://examregistration.github.com/certification/ACTIONS',
+          etapa: 'ferramentas',
+        },
+      ],
+    },
+
+    // --- sre ---
+    {
+      slug: 'sre',
+      nome: 'SRE (Site Reliability Engineer)',
+      resumo:
+        'Garante confiabilidade, disponibilidade e performance de sistemas em produção com práticas de engenharia.',
+      demanda: 'alta',
+      faixaSalarialBR: 'R$ 8.000 – R$ 30.000',
+      salarioBR: {
+        junior: 'R$ 8.000 – R$ 12.000',
+        pleno: 'R$ 12.000 – R$ 20.000',
+        senior: 'R$ 20.000 – R$ 30.000',
+        fonte: 'Glassdoor, LinkedIn Salary, pesquisa Techguide 2025',
+        atualizadoEm: '2025-01',
+        observacao:
+          'SRE sênior em grandes empresas de tecnologia ou com foco em remote internacional pode ultrapassar R$ 40.000. Cargo emergente no Brasil com alta demanda.',
+      },
+      linksVagas: [
+        {
+          plataforma: 'LinkedIn',
+          url: 'https://www.linkedin.com/jobs/search/?keywords=site+reliability+engineer&location=Brasil',
+        },
+        {
+          plataforma: 'Gupy',
+          url: 'https://portal.gupy.io/job-search/term=sre+site+reliability',
+        },
+        {
+          plataforma: 'Programathor',
+          url: 'https://programathor.com.br/jobs-sre',
+        },
+        {
+          plataforma: 'Glassdoor',
+          url: 'https://www.glassdoor.com.br/Vagas/brasil-site-reliability-engineer-vagas-SRCH_IL.0,6_IN36_KO7,33.htm',
+        },
+      ],
+      tempoEstimado: {
+        total: '24 a 36 meses',
+        porFase: {
+          iniciante: '8 a 10 meses',
+          intermediario: '8 a 12 meses',
+          avancado: '8 a 14 meses',
+        },
+      },
+      faq: [
+        {
+          pergunta: 'Preciso ter experiência como desenvolvedor para ser SRE?',
+          resposta:
+            'É muito recomendado. SREs escrevem código para automação, tooling e redução de toil. Ter base em pelo menos uma linguagem (Python, Go ou Java) é quase obrigatório. Muitos SREs vêm de dev ou de ops com habilidade de programação.',
+        },
+        {
+          pergunta: 'Qual a diferença entre SRE e DevOps?',
+          resposta:
+            'DevOps é uma cultura e conjunto de práticas focadas no ciclo de entrega. SRE é uma implementação específica dessas práticas com foco em confiabilidade: define SLOs, gerencia error budgets, faz on-call estruturado e postmortems blameless.',
+        },
+        {
+          pergunta: 'O que são SLO, SLA e SLI na prática?',
+          resposta:
+            'SLI (Service Level Indicator) é a métrica medida (ex: % de requisições com latência < 200ms). SLO (Service Level Objective) é a meta interna (ex: 99,9% das requisições). SLA (Service Level Agreement) é o contrato com o cliente, geralmente mais flexível que o SLO.',
+        },
+        {
+          pergunta: 'Como funciona o on-call de SRE?',
+          resposta:
+            'O SRE entra em escala de sobreaviso para responder a incidentes fora do horário comercial. Boas empresas pagam adicional de sobreaviso e limitam a quantidade de alertas acionáveis por turno. O objetivo é reduzir toil via automação para que o on-call seja sustentável.',
+        },
+        {
+          pergunta: 'Quais linguagens de programação são mais usadas por SREs?',
+          resposta:
+            'Python é o mais comum para automação e scripts. Go é preferido para ferramentas de alta performance e é a linguagem de muitas ferramentas CNCF (Kubernetes, Prometheus). Bash ainda é muito usado para scripts operacionais.',
+        },
+        {
+          pergunta: 'Chaos engineering é necessário para um SRE?',
+          resposta:
+            'Não é obrigatório para início de carreira, mas é uma competência valiosa para sênior. Ferramentas como Chaos Monkey (Netflix), Litmus e Gremlin permitem injetar falhas controladas para validar a resiliência dos sistemas antes que falhas reais ocorram.',
+        },
+        {
+          pergunta: 'Existe certificação específica para SRE?',
+          resposta:
+            'A certificação mais reconhecida é o SRE Foundation do DevOps Institute. CKA (Kubernetes) e Google Professional Cloud DevOps Engineer também são muito valorizadas. Não há uma certificação "SRE oficial" do Google, mas o conteúdo do livro SRE deles é a referência da área.',
+        },
+        {
+          pergunta: 'Como medir toil e quando automatizar?',
+          resposta:
+            'Toil é trabalho manual, repetitivo e não escalável. O livro SRE do Google recomenda manter toil abaixo de 50% do tempo de trabalho. Se uma tarefa leva mais de 2 horas por semana e é repetitiva, é candidata a automação.',
+        },
+      ],
+      roadmap: [
+        {
+          id: 'sre-fundamentos-conceitos',
+          titulo: 'Fundamentos de SRE',
+          descricao:
+            'SLO, SLA, SLI, error budgets, toil, incidentes (on-call) e blameless postmortems. Cultura SRE vs DevOps.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Site Reliability Engineering — livro Google (gratuito online)',
+              url: 'https://sre.google/sre-book/table-of-contents/',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'The Site Reliability Workbook — Google (gratuito online)',
+              url: 'https://sre.google/workbook/table-of-contents/',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Full Cycle — SRE na prática (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Google SRE resources — artigos e vídeos',
+              url: 'https://sre.google/resources/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Alura — SRE: fundamentos e práticas (PT-BR)',
+              url: 'https://www.alura.com.br/artigos/sre-o-que-e-site-reliability-engineering',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'sre-linux-programacao',
+          titulo: 'Linux e programação para SRE',
+          descricao:
+            'Linux avançado (performance, sistemas de arquivos, kernel), Python e Go para automação e tooling.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'LINUXtips — Linux avançado (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Systems Performance — Brendan Gregg (referência)',
+              url: 'https://www.brendangregg.com/systems-performance-2nd-edition-book.html',
+              tipo: 'livro',
+              gratuito: false,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Go Tour — tutorial interativo oficial (gratuito)',
+              url: 'https://go.dev/tour/',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Automate the Boring Stuff with Python — livro gratuito',
+              url: 'https://automatetheboringstuff.com/',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Brendan Gregg — Linux Performance Tools (YouTube)',
+              url: 'https://www.youtube.com/@BrendanGregg',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'sre-containers-kubernetes',
+          titulo: 'Containers e Kubernetes para SRE',
+          descricao:
+            'Docker, Kubernetes internals, troubleshooting de pods, resource limits, HPA/VPA e cluster management.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Descomplicando o Kubernetes — LINUXtips (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Kubernetes — documentação oficial PT-BR',
+              url: 'https://kubernetes.io/pt-br/docs/home/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Killercoda — K8s troubleshooting labs',
+              url: 'https://killercoda.com/kubernetes',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Kubernetes HPA — documentação oficial PT-BR',
+              url: 'https://kubernetes.io/pt-br/docs/tasks/run-application/horizontal-pod-autoscale/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'sre-redes-distribuidos',
+          titulo: 'Sistemas distribuídos e redes',
+          descricao:
+            'Teoria CAP, consistência eventual, circuit breakers, rate limiting, retry strategies e balanceamento de carga.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Designing Distributed Systems — livro gratuito Microsoft',
+              url: 'https://azure.microsoft.com/en-us/resources/designing-distributed-systems/',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Martin Fowler — Patterns of Distributed Systems (artigos)',
+              url: 'https://martinfowler.com/articles/patterns-of-distributed-systems/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Full Cycle — Arquitetura de sistemas distribuídos (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'AWS — Chaos Engineering e resiliência (PT-BR)',
+              url: 'https://aws.amazon.com/pt/architecture/resilience/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'sre-cloud',
+          titulo: 'Cloud para SRE',
+          descricao:
+            'AWS/GCP/Azure: gerenciamento de disponibilidade, multi-AZ, auto scaling, managed services e runbooks de cloud.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'AWS Well-Architected Framework — pilar de confiabilidade (PT-BR)',
+              url: 'https://docs.aws.amazon.com/wellarchitected/latest/reliability-pillar/welcome.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Google Cloud — Reliability and SRE resources',
+              url: 'https://cloud.google.com/reliability',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'LINUXtips — AWS para SRE (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'AWS Free Tier — conta gratuita para praticar',
+              url: 'https://aws.amazon.com/free/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'sre-observabilidade',
+          titulo: 'Observabilidade e resposta a incidentes',
+          descricao:
+            'Prometheus, Grafana, PagerDuty/OpsGenie, runbooks, alertas acionáveis e gestão de incidentes.',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Prometheus — getting started',
+              url: 'https://prometheus.io/docs/prometheus/latest/getting_started/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Grafana — tutoriais gratuitos',
+              url: 'https://grafana.com/tutorials/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'PagerDuty — Incident Response Guide (gratuito)',
+              url: 'https://response.pagerduty.com/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'LINUXtips — Observabilidade com Prometheus e Grafana (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Grafana Play — ambiente de demonstração gratuito',
+              url: 'https://play.grafana.org/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Full Cycle — Incident Management e postmortem (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'sre-slo-error-budget',
+          titulo: 'SLOs, SLIs e Error Budgets na prática',
+          descricao:
+            'Definição de SLIs relevantes, cálculo de error budget, alertas baseados em burn rate e dashboards de confiabilidade.',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Google — Implementing SLOs (capítulo gratuito do workbook)',
+              url: 'https://sre.google/workbook/implementing-slos/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Sloth — gerador de SLOs para Prometheus (open-source)',
+              url: 'https://sloth.dev/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'OpenSLO — especificação aberta de SLOs',
+              url: 'https://openslo.com/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Nobl9 — SLO tracker gratuito (plano community)',
+              url: 'https://nobl9.com/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'sre-tracing-logs',
+          titulo: 'Tracing distribuído e gestão de logs',
+          descricao:
+            'OpenTelemetry, Jaeger, Zipkin, ELK Stack, Loki e correlação de traces com logs e métricas.',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'OpenTelemetry — documentação oficial',
+              url: 'https://opentelemetry.io/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Jaeger — distributed tracing (getting started)',
+              url: 'https://www.jaegertracing.io/docs/latest/getting-started/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Grafana Loki — getting started',
+              url: 'https://grafana.com/docs/loki/latest/get-started/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Full Cycle — OpenTelemetry na prática (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Elastic Observability — tutoriais gratuitos',
+              url: 'https://www.elastic.co/guide/en/observability/current/index.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'sre-chaos-resiliencia',
+          titulo: 'Chaos Engineering e resiliência',
+          descricao:
+            'Princípios de chaos, Chaos Monkey, Litmus Chaos, gamedays, testes de falha e validação de SLOs sob caos.',
+          etapa: 'ferramentas',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'Principles of Chaos Engineering — site oficial',
+              url: 'https://principlesofchaos.org/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Litmus Chaos — documentação e labs (open-source)',
+              url: 'https://litmuschaos.io/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'AWS Fault Injection Service — documentação PT-BR',
+              url: 'https://docs.aws.amazon.com/fis/latest/userguide/what-is.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Netflix Tech Blog — Chaos Engineering (artigos)',
+              url: 'https://netflixtechblog.com/tagged/chaos-engineering',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'sre-capacity',
+          titulo: 'Capacity planning e escalabilidade',
+          descricao:
+            'Análise de carga, previsão de crescimento, autoscaling (HPA/VPA/KEDA), load testing e otimização de custos.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'k6 — load testing (documentação)',
+              url: 'https://grafana.com/docs/k6/latest/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Kubernetes HPA — documentação oficial PT-BR',
+              url: 'https://kubernetes.io/pt-br/docs/tasks/run-application/horizontal-pod-autoscale/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'KEDA — Kubernetes Event-Driven Autoscaling (documentação)',
+              url: 'https://keda.sh/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Locust — load testing open-source (documentação)',
+              url: 'https://docs.locust.io/en/stable/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'AWS Auto Scaling — documentação PT-BR',
+              url: 'https://docs.aws.amazon.com/pt_br/autoscaling/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'sre-iac-automacao',
+          titulo: 'IaC e automação de toil',
+          descricao:
+            'Terraform, Ansible, runbook automation, scripts de remediação e redução sistemática de trabalho manual.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'HashiCorp Learn — Terraform tutoriais gratuitos',
+              url: 'https://developer.hashicorp.com/terraform/tutorials',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'LINUXtips — Terraform e Ansible (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Stackstorm — automação de runbooks (documentação)',
+              url: 'https://docs.stackstorm.com/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Ansible — automação operacional (documentação)',
+              url: 'https://docs.ansible.com/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+      ],
+      certificacoes: [
+        {
+          nome: 'SRE Foundation',
+          provedor: 'DevOps Institute',
+          nivel: 'iniciante',
+          formato: 'prova',
+          custoUSD: 400,
+          url: 'https://www.devopsinstitute.com/certifications/sre-foundation/',
+          etapa: 'fundamentos',
+          observacao: 'Principal certificação focada especificamente em SRE.',
+        },
+        {
+          nome: 'Certified Kubernetes Administrator (CKA)',
+          provedor: 'CNCF / Linux Foundation',
+          nivel: 'profissional',
+          formato: 'prova',
+          custoUSD: 395,
+          url: 'https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/',
+          etapa: 'ferramentas',
+          observacao: 'Prova prática no terminal. Fundamental para SREs que operam K8s.',
+        },
+        {
+          nome: 'Google Professional Cloud DevOps Engineer',
+          provedor: 'Google Cloud',
+          nivel: 'profissional',
+          formato: 'prova',
+          custoUSD: 200,
+          url: 'https://cloud.google.com/learn/certification/cloud-devops-engineer',
+          etapa: 'especializacao',
+          observacao: 'Cobrido conteúdo de SRE alinhado com as práticas do Google.',
+        },
+        {
+          nome: 'AWS Certified SysOps Administrator – Associate',
+          provedor: 'AWS',
+          nivel: 'associate',
+          formato: 'prova',
+          custoUSD: 150,
+          url: 'https://aws.amazon.com/pt/certification/certified-sysops-admin-associate/',
+          etapa: 'ferramentas',
+          observacao: 'Boa certificação para SREs que trabalham com AWS.',
+        },
+        {
+          nome: 'Certified Kubernetes Security Specialist (CKS)',
+          provedor: 'CNCF / Linux Foundation',
+          nivel: 'profissional',
+          formato: 'prova',
+          custoUSD: 395,
+          url: 'https://training.linuxfoundation.org/certification/certified-kubernetes-security-specialist/',
+          etapa: 'especializacao',
+          observacao: 'Exige CKA como pré-requisito. Para SREs com foco em segurança.',
+        },
+      ],
+    },
+
+    // --- cloud-architect ---
+    {
+      slug: 'cloud-architect',
+      nome: 'Arquiteto de Cloud',
+      resumo:
+        'Projeta soluções em AWS, Azure ou GCP com foco em escalabilidade, segurança e custo-benefício.',
+      demanda: 'alta',
+      faixaSalarialBR: 'R$ 10.000 – R$ 35.000',
+      salarioBR: {
+        junior: 'R$ 10.000 – R$ 15.000',
+        pleno: 'R$ 15.000 – R$ 25.000',
+        senior: 'R$ 25.000 – R$ 35.000',
+        fonte: 'Glassdoor, LinkedIn Salary, pesquisa Techguide 2025',
+        atualizadoEm: '2025-01',
+        observacao:
+          'Cargo sênior com poucos profissionais certificados no Brasil. Posições remotas para empresas estrangeiras podem superar R$ 50.000.',
+      },
+      linksVagas: [
+        {
+          plataforma: 'LinkedIn',
+          url: 'https://www.linkedin.com/jobs/search/?keywords=arquiteto+cloud&location=Brasil',
+        },
+        {
+          plataforma: 'Gupy',
+          url: 'https://portal.gupy.io/job-search/term=arquiteto+cloud',
+        },
+        {
+          plataforma: 'Programathor',
+          url: 'https://programathor.com.br/jobs-cloud-architect',
+        },
+        {
+          plataforma: 'Glassdoor',
+          url: 'https://www.glassdoor.com.br/Vagas/brasil-cloud-architect-vagas-SRCH_IL.0,6_IN36_KO7,22.htm',
+        },
+      ],
+      tempoEstimado: {
+        total: '36 a 60 meses',
+        porFase: {
+          iniciante: '12 a 18 meses',
+          intermediario: '12 a 18 meses',
+          avancado: '12 a 24 meses',
+        },
+      },
+      faq: [
+        {
+          pergunta: 'Preciso ser desenvolvedor antes de virar arquiteto de cloud?',
+          resposta:
+            'Não obrigatoriamente, mas experiência técnica profunda é essencial. Arquitetos de cloud geralmente vêm de DevOps, engenharia de sistemas ou desenvolvimento. Sem experiência prática em pelo menos uma área técnica, fica difícil tomar decisões arquiteturais sólidas.',
+        },
+        {
+          pergunta: 'Qual cloud devo me especializar: AWS, Azure ou GCP?',
+          resposta:
+            'No Brasil, AWS tem a maior fatia de mercado e mais vagas. Azure é forte em empresas que usam ecossistema Microsoft. GCP tem crescimento em dados e IA. Arquitetos sênior frequentemente conhecem as três, mas começar com AWS é a escolha mais segura para empregabilidade.',
+        },
+        {
+          pergunta: 'O que é o Well-Architected Framework e por que é importante?',
+          resposta:
+            'É um conjunto de melhores práticas da AWS (com equivalentes no Azure e GCP) baseado em 6 pilares: excelência operacional, segurança, confiabilidade, eficiência de performance, otimização de custos e sustentabilidade. É a base de todo design de solução em cloud profissional.',
+        },
+        {
+          pergunta: 'Quantas certificações cloud preciso ter?',
+          resposta:
+            'Para arquiteto, o mínimo recomendado é uma certificação Professional ou Expert de pelo menos uma cloud (AWS Solutions Architect Professional, Azure AZ-305 ou Google Professional Cloud Architect). Ter a cadeia completa de um provedor tem mais peso que ter várias certificações básicas.',
+        },
+        {
+          pergunta: 'O que é FinOps e por que um arquiteto precisa saber?',
+          resposta:
+            'FinOps (Financial Operations) é a prática de gerenciar custos de cloud. Arquitetos mal-treinados podem criar arquiteturas que gastam 3x o necessário. Saber dimensionar corretamente, escolher entre on-demand, reserved e spot instances, e usar serviços managed vs self-managed impacta diretamente o custo.',
+        },
+        {
+          pergunta: 'Qual a diferença entre arquiteto de cloud e arquiteto de software?',
+          resposta:
+            'Arquiteto de software foca em design de sistemas, padrões de código e decisões de tecnologia. Arquiteto de cloud foca em como distribuir, escalar e operar esses sistemas em provedores cloud, incluindo serviços gerenciados, networking, segurança e custo.',
+        },
+        {
+          pergunta: 'Multi-cloud é uma boa estratégia?',
+          resposta:
+            'Depende. Multi-cloud dá flexibilidade e evita lock-in, mas aumenta complexidade operacional e custo de treinamento. Para a maioria das empresas, começar com uma cloud e amadurecer é mais sábio. Multi-cloud faz sentido para empresas grandes com necessidades específicas de cada provedor.',
+        },
+        {
+          pergunta: 'Landing Zone e Control Tower: o que são?',
+          resposta:
+            'Landing Zone é a arquitetura base de uma conta cloud: estrutura de contas, IAM, redes, logging e segurança configurados de forma segura e escalável. AWS Control Tower automatiza a criação de Landing Zones multi-conta. É o ponto de partida de qualquer adoção cloud empresarial.',
+        },
+      ],
+      roadmap: [
+        {
+          id: 'ca-linux-redes',
+          titulo: 'Linux e fundamentos de redes',
+          descricao:
+            'Base essencial: Linux, TCP/IP, DNS, HTTP, firewalls, VPNs e como esses conceitos se traduzem para cloud.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'LINUXtips — Linux e Redes (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'The Linux Command Line — livro gratuito',
+              url: 'https://linuxcommand.org/tlcl.php',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Redes de Computadores — Bóson Treinamentos (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/playlist?list=PLucm8g_ezqNpGh95n-OdEk06ity7YYfvU',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Computer Networking: A Top-Down Approach — slides gratuitos',
+              url: 'https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'ca-cloud-fundamentos',
+          titulo: 'Fundamentos de cloud computing',
+          descricao:
+            'Modelos IaaS/PaaS/SaaS, regiões e zonas de disponibilidade, rede virtual, compute, storage e IAM.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'AWS Cloud Practitioner Essentials — curso gratuito oficial',
+              url: 'https://explore.skillbuilder.aws/learn/course/134/aws-cloud-practitioner-essentials',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Microsoft Azure Fundamentals (AZ-900) — Microsoft Learn PT-BR',
+              url: 'https://learn.microsoft.com/pt-br/training/paths/az-900-describe-cloud-concepts/',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Google Cloud Skills Boost — trilhas gratuitas',
+              url: 'https://www.cloudskillsboost.google/',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'LINUXtips — AWS do Zero (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'AWS Free Tier — conta gratuita para praticar',
+              url: 'https://aws.amazon.com/free/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'ca-seguranca-iam',
+          titulo: 'Segurança em cloud e IAM',
+          descricao:
+            'IAM, políticas de acesso mínimo, MFA, KMS, secrets management, compliance (SOC2, LGPD) e shared responsibility model.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'AWS IAM — documentação e melhores práticas (PT-BR)',
+              url: 'https://docs.aws.amazon.com/pt_br/IAM/latest/UserGuide/best-practices.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'AWS Security Hub — getting started (PT-BR)',
+              url: 'https://docs.aws.amazon.com/pt_br/securityhub/latest/userguide/what-is-securityhub.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Microsoft — Cloud Security Benchmark (gratuito)',
+              url: 'https://learn.microsoft.com/pt-br/security/benchmark/azure/introduction',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'LINUXtips — Segurança em Cloud (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'ca-containers-kubernetes',
+          titulo: 'Containers e orquestração',
+          descricao:
+            'Docker, Kubernetes, EKS/AKS/GKE, serverless containers (Fargate, Cloud Run) e estratégias de deploy.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Descomplicando o Kubernetes — LINUXtips (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'AWS EKS — workshop gratuito',
+              url: 'https://www.eksworkshop.com/',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Kubernetes — documentação oficial PT-BR',
+              url: 'https://kubernetes.io/pt-br/docs/home/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'AWS Fargate — getting started (PT-BR)',
+              url: 'https://docs.aws.amazon.com/pt_br/AmazonECS/latest/userguide/getting-started-fargate.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'ca-iac',
+          titulo: 'Infrastructure as Code',
+          descricao:
+            'Terraform para provisionamento multi-cloud, CloudFormation/ARM/Deployment Manager, CDK e GitOps.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'HashiCorp Learn — Terraform tutoriais gratuitos',
+              url: 'https://developer.hashicorp.com/terraform/tutorials',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'LINUXtips — Terraform na prática (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'AWS CDK — workshop gratuito',
+              url: 'https://cdkworkshop.com/',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'AWS CloudFormation — documentação PT-BR',
+              url: 'https://docs.aws.amazon.com/pt_br/cloudformation/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'ca-well-architected',
+          titulo: 'Well-Architected Framework',
+          descricao:
+            'Pilares: excelência operacional, segurança, confiabilidade, performance, custo e sustentabilidade.',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'AWS Well-Architected Framework — documentação PT-BR',
+              url: 'https://aws.amazon.com/pt/architecture/well-architected/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Azure Architecture Center — documentação PT-BR',
+              url: 'https://learn.microsoft.com/pt-br/azure/architecture/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Google Cloud Architecture Framework',
+              url: 'https://cloud.google.com/architecture/framework',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'AWS Well-Architected Tool — ferramenta gratuita no console AWS',
+              url: 'https://aws.amazon.com/pt/well-architected-tool/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'AWS Architecture Blog — estudos de caso reais',
+              url: 'https://aws.amazon.com/blogs/architecture/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'ca-networking-cloud',
+          titulo: 'Networking avançado em cloud',
+          descricao:
+            'VPC design, transit gateway, Direct Connect/ExpressRoute, VPN, NAT, WAF, CDN (CloudFront/Akamai) e DNS.',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'AWS VPC — documentação e melhores práticas (PT-BR)',
+              url: 'https://docs.aws.amazon.com/pt_br/vpc/latest/userguide/what-is-amazon-vpc.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'AWS Networking Workshop — workshop gratuito',
+              url: 'https://www.networking-workshop.aws/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Full Cycle — Networking em Cloud (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Azure Networking — documentação PT-BR',
+              url: 'https://learn.microsoft.com/pt-br/azure/networking/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'ca-serverless',
+          titulo: 'Serverless e arquiteturas event-driven',
+          descricao:
+            'AWS Lambda, API Gateway, EventBridge, SQS/SNS, Step Functions e padrões de arquitetura serverless.',
+          etapa: 'ferramentas',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'AWS Lambda — documentação PT-BR',
+              url: 'https://docs.aws.amazon.com/pt_br/lambda/latest/dg/welcome.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Serverless Framework — documentação e tutoriais',
+              url: 'https://www.serverless.com/framework/docs',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Full Cycle — Serverless na prática (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'AWS Serverless Application Model (SAM) — documentação',
+              url: 'https://docs.aws.amazon.com/serverless-application-model/latest/developerguide/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Serverless Land — patterns e exemplos AWS',
+              url: 'https://serverlessland.com/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'ca-databases-cloud',
+          titulo: 'Bancos de dados em cloud',
+          descricao:
+            'RDS, Aurora, DynamoDB, Cosmos DB, Spanner. Backup, replicação, multi-region e escolha do banco certo.',
+          etapa: 'ferramentas',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'AWS RDS — documentação PT-BR',
+              url: 'https://docs.aws.amazon.com/pt_br/rds/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'AWS DynamoDB — getting started (PT-BR)',
+              url: 'https://docs.aws.amazon.com/pt_br/amazondynamodb/latest/developerguide/GettingStartedDynamoDB.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Full Cycle — Bancos de dados em cloud (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Azure Database — documentação e guias PT-BR',
+              url: 'https://learn.microsoft.com/pt-br/azure/databases-and-data/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'ca-multicloud',
+          titulo: 'Estratégias multi-cloud e FinOps',
+          descricao:
+            'Gestão de custos, reserved instances, spot instances, FinOps, estratégia multi-cloud e landing zones.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'FinOps Foundation — documentação gratuita',
+              url: 'https://www.finops.org/introduction/what-is-finops/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'AWS Cost Explorer — guia de otimização PT-BR',
+              url: 'https://docs.aws.amazon.com/pt_br/cost-management/latest/userguide/ce-what-is.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Infracost — estimativa de custo de IaC (open-source)',
+              url: 'https://www.infracost.io/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'AWS Control Tower — documentação e landing zones',
+              url: 'https://docs.aws.amazon.com/controltower/latest/userguide/what-is-control-tower.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: "Cloud FinOps — O'Reilly (capítulos de amostra gratuitos)",
+              url: 'https://www.oreilly.com/library/view/cloud-finops/9781492054610/',
+              tipo: 'livro',
+              gratuito: false,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'ca-disaster-recovery',
+          titulo: 'Disaster Recovery e alta disponibilidade',
+          descricao:
+            'RTO/RPO, estratégias de DR (pilot light, warm standby, multi-site), backup e failover automático.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'AWS Disaster Recovery — whitepaper e documentação',
+              url: 'https://docs.aws.amazon.com/whitepapers/latest/disaster-recovery-workloads-on-aws/disaster-recovery-workloads-on-aws.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'AWS Backup — documentação PT-BR',
+              url: 'https://docs.aws.amazon.com/pt_br/aws-backup/latest/devguide/whatisbackup.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Azure Site Recovery — documentação PT-BR',
+              url: 'https://learn.microsoft.com/pt-br/azure/site-recovery/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'LINUXtips — Alta disponibilidade em cloud (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'ca-dados-ia',
+          titulo: 'Cloud para dados e IA',
+          descricao:
+            'Data lakes (S3/ADLS), data warehouses (Redshift/BigQuery/Synapse), serviços gerenciados de ML e AI.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'AWS Analytics — serviços e arquiteturas de dados',
+              url: 'https://aws.amazon.com/pt/big-data/datalakes-and-analytics/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Google BigQuery — documentação e labs gratuitos',
+              url: 'https://cloud.google.com/bigquery/docs',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Full Cycle — Data Lakes e arquitetura de dados (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'AWS SageMaker — getting started (PT-BR)',
+              url: 'https://docs.aws.amazon.com/pt_br/sagemaker/latest/dg/whatis.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+      ],
+      certificacoes: [
+        {
+          nome: 'AWS Certified Cloud Practitioner',
+          provedor: 'AWS',
+          nivel: 'iniciante',
+          formato: 'prova',
+          custoUSD: 100,
+          url: 'https://aws.amazon.com/pt/certification/certified-cloud-practitioner/',
+          etapa: 'fundamentos',
+          observacao: 'Primeiro passo recomendado para quem quer seguir a trilha AWS.',
+        },
+        {
+          nome: 'AWS Certified Solutions Architect – Associate',
+          provedor: 'AWS',
+          nivel: 'associate',
+          formato: 'prova',
+          custoUSD: 150,
+          url: 'https://aws.amazon.com/pt/certification/certified-solutions-architect-associate/',
+          etapa: 'ferramentas',
+          observacao: 'Certificação mais valorizada no Brasil para arquitetos cloud AWS.',
+        },
+        {
+          nome: 'AWS Certified Solutions Architect – Professional',
+          provedor: 'AWS',
+          nivel: 'profissional',
+          formato: 'prova',
+          custoUSD: 300,
+          url: 'https://aws.amazon.com/pt/certification/certified-solutions-architect-professional/',
+          etapa: 'especializacao',
+          observacao: 'Certificação de maior prestígio na trilha AWS. Exige SAA-C03 ou experiência equivalente.',
+        },
+        {
+          nome: 'Microsoft Azure Solutions Architect Expert (AZ-305)',
+          provedor: 'Microsoft',
+          nivel: 'expert',
+          formato: 'prova',
+          custoUSD: 165,
+          url: 'https://learn.microsoft.com/pt-br/credentials/certifications/azure-solutions-architect/',
+          etapa: 'especializacao',
+          observacao: 'Exige AZ-104 como pré-requisito.',
+        },
+        {
+          nome: 'Google Professional Cloud Architect',
+          provedor: 'Google Cloud',
+          nivel: 'profissional',
+          formato: 'prova',
+          custoUSD: 200,
+          url: 'https://cloud.google.com/learn/certification/cloud-architect',
+          etapa: 'especializacao',
+          observacao: 'Certificação mais reconhecida na trilha Google Cloud.',
+        },
+      ],
+    },
+
+    // --- platform-engineer ---
+    {
+      slug: 'platform-engineer',
+      nome: 'Platform Engineer',
+      resumo:
+        'Constrói e mantém plataformas internas (IDP) que habilitam times de produto a entregar software com autonomia.',
+      demanda: 'alta',
+      faixaSalarialBR: 'R$ 9.000 – R$ 32.000',
+      salarioBR: {
+        junior: 'R$ 9.000 – R$ 13.000',
+        pleno: 'R$ 13.000 – R$ 22.000',
+        senior: 'R$ 22.000 – R$ 32.000',
+        fonte: 'Glassdoor, LinkedIn Salary, pesquisa Techguide 2025',
+        atualizadoEm: '2025-01',
+        observacao:
+          'Cargo emergente com alta demanda em scale-ups e grandes empresas de tecnologia. Poucas pessoas com o perfil completo no mercado brasileiro.',
+      },
+      linksVagas: [
+        {
+          plataforma: 'LinkedIn',
+          url: 'https://www.linkedin.com/jobs/search/?keywords=platform+engineer&location=Brasil',
+        },
+        {
+          plataforma: 'Gupy',
+          url: 'https://portal.gupy.io/job-search/term=platform+engineer',
+        },
+        {
+          plataforma: 'Programathor',
+          url: 'https://programathor.com.br/jobs-platform-engineer',
+        },
+        {
+          plataforma: 'Glassdoor',
+          url: 'https://www.glassdoor.com.br/Vagas/brasil-platform-engineer-vagas-SRCH_IL.0,6_IN36_KO7,24.htm',
+        },
+      ],
+      tempoEstimado: {
+        total: '30 a 48 meses',
+        porFase: {
+          iniciante: '10 a 14 meses',
+          intermediario: '10 a 16 meses',
+          avancado: '10 a 18 meses',
+        },
+      },
+      faq: [
+        {
+          pergunta: 'O que faz um Platform Engineer no dia a dia?',
+          resposta:
+            'Constrói ferramentas, pipelines e abstrações que os times de produto usam para fazer deploy, monitorar e operar suas aplicações. Em vez de fazer deploys para outros times, cria plataformas self-service (IDPs) que os times usam diretamente. Cuida da experiência do desenvolvedor interno.',
+        },
+        {
+          pergunta: 'Qual a diferença entre Platform Engineer, DevOps e SRE?',
+          resposta:
+            'Platform Engineer constrói a plataforma interna que outros times usam. DevOps foca no ciclo de entrega e automação de infra. SRE foca em confiabilidade e operação em produção. Na prática, há sobreposição, mas Platform Engineering surgiu como evolução para escalar o trabalho de DevOps em organizações grandes.',
+        },
+        {
+          pergunta: 'O que é um IDP (Internal Developer Platform)?',
+          resposta:
+            'É uma plataforma construída internamente para que os times de produto façam deploy, monitorem e operem suas aplicações sem precisar de suporte constante de infra. Ferramentas como Backstage (Spotify), Port e Cortex são exemplos de portais de IDP. O objetivo é aumentar a autonomia dos desenvolvedores.',
+        },
+        {
+          pergunta: 'Backstage é obrigatório para Platform Engineering?',
+          resposta:
+            'Não obrigatório, mas é a ferramenta mais popular de portal de desenvolvedor. Muitas empresas usam Backstage open-source e customizam. Entender os conceitos de software catalog, scaffolding templates e plugins é mais importante que saber uma ferramenta específica.',
+        },
+        {
+          pergunta: 'Preciso saber programar bem para ser Platform Engineer?',
+          resposta:
+            'Sim. Platform Engineers escrevem operadores Kubernetes, plugins para Backstage, automações em Python/Go e customizações de ferramentas. Nível pleno de programação (preferencialmente Go ou Python) é necessário. É mais próximo de engenharia de software do que de administração de sistemas.',
+        },
+        {
+          pergunta: 'O que são "golden paths" em Platform Engineering?',
+          resposta:
+            'São caminhos pré-definidos e recomendados pela plataforma para realizar tarefas comuns (criar um novo serviço, fazer deploy, configurar observabilidade). Reduzem a carga cognitiva dos desenvolvedores e garantem boas práticas. Não são obrigatórios, mas são o caminho de menor resistência.',
+        },
+        {
+          pergunta: 'GitOps é obrigatório para Platform Engineering?',
+          resposta:
+            'Na prática, quase sempre. ArgoCD e Flux são as ferramentas mais comuns. GitOps garante que o estado da plataforma é versionado, auditável e reproduzível. É o padrão dominante em organizações que adotam Platform Engineering.',
+        },
+        {
+          pergunta: 'Quais são as maiores armadilhas de Platform Engineering?',
+          resposta:
+            'Construir uma plataforma que ninguém usa porque não resolve os problemas reais dos times. Platform Engineering exige forte foco em developer experience: entrevistar os usuários internos, medir adoção e iterar. Plataformas muito rígidas ou complexas são abandonadas.',
+        },
+      ],
+      roadmap: [
+        {
+          id: 'pe-linux-programacao',
+          titulo: 'Linux e programação avançada',
+          descricao:
+            'Linux avançado, Go ou Python para automação, APIs REST, SDKs de cloud e ferramentas de linha de comando.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'LINUXtips — Linux avançado (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Go Tour — tutorial interativo oficial (gratuito)',
+              url: 'https://go.dev/tour/',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Effective Go — documentação oficial Go',
+              url: 'https://go.dev/doc/effective_go',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Automate the Boring Stuff with Python — livro gratuito',
+              url: 'https://automatetheboringstuff.com/',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Full Cycle — Go para DevOps e Platform Engineering (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'pe-containers-docker',
+          titulo: 'Containers e Docker',
+          descricao:
+            'Docker avançado, multi-stage builds, imagens mínimas, registro de containers (ECR, GHCR) e segurança de imagens.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Fabrício Veronez — Docker avançado (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@fabricioveronez',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Docker — documentação oficial',
+              url: 'https://docs.docker.com/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Play with Docker — laboratório online gratuito',
+              url: 'https://labs.play-with-docker.com/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Trivy — scanner de vulnerabilidades em imagens (documentação)',
+              url: 'https://trivy.dev/latest/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'pe-kubernetes',
+          titulo: 'Kubernetes avançado e GitOps',
+          descricao:
+            'Operators, custom resources (CRDs), ArgoCD, Flux, admission webhooks e gestão de multi-cluster.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Descomplicando o Kubernetes — LINUXtips (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'ArgoCD — documentação oficial',
+              url: 'https://argo-cd.readthedocs.io/en/stable/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Killercoda — ArgoCD labs gratuitos',
+              url: 'https://killercoda.com/argoproj',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Kubernetes Operators — documentação oficial',
+              url: 'https://kubernetes.io/docs/concepts/extend-kubernetes/operator/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Flux CD — documentação e getting started',
+              url: 'https://fluxcd.io/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'pe-iac-terraform',
+          titulo: 'IaC e automação de infraestrutura',
+          descricao:
+            'Terraform avançado (módulos, workspaces, backends remotos), Pulumi, Crossplane e automação de provisionamento.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'HashiCorp Learn — Terraform tutoriais gratuitos',
+              url: 'https://developer.hashicorp.com/terraform/tutorials',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'LINUXtips — Terraform avançado (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Crossplane — documentação oficial (Kubernetes-native IaC)',
+              url: 'https://docs.crossplane.io/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Pulumi — getting started (documentação)',
+              url: 'https://www.pulumi.com/docs/get-started/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'pe-cicd-avancado',
+          titulo: 'CI/CD avançado e pipelines como produto',
+          descricao:
+            'GitHub Actions avançado, templates reutilizáveis, pipelines self-service, Tekton e gestão de segredos em pipeline.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'GitHub Actions — documentação avançada PT-BR',
+              url: 'https://docs.github.com/pt/actions',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Tekton — pipelines Kubernetes-native (documentação)',
+              url: 'https://tekton.dev/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Full Cycle — CI/CD avançado (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Dagger — pipelines portáveis em código (documentação)',
+              url: 'https://docs.dagger.io/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'pe-idp',
+          titulo: 'Internal Developer Platform (IDP)',
+          descricao:
+            'Design de plataformas internas, developer experience, abstrações de self-service e golden paths.',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Platform Engineering — whitepaper CNCF (gratuito)',
+              url: 'https://tag-app-delivery.cncf.io/whitepapers/platforms/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Internal Developer Platform — guia e exemplos',
+              url: 'https://internaldeveloperplatform.org/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'DevEx (Developer Experience) — artigo ACM',
+              url: 'https://queue.acm.org/detail.cfm?id=3595878',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Team Topologies — livro referência (pago)',
+              url: 'https://teamtopologies.com/book',
+              tipo: 'livro',
+              gratuito: false,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Humanitec — State of Platform Engineering Report 2024 (gratuito)',
+              url: 'https://humanitec.com/state-of-platform-engineering',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'pe-backstage',
+          titulo: 'Backstage e portais de desenvolvedor',
+          descricao:
+            'Spotify Backstage: software catalog, tech docs, scaffolding templates, plugins e customizações.',
+          etapa: 'ferramentas',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'Backstage — getting started gratuito',
+              url: 'https://backstage.io/docs/getting-started/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Backstage — tutorial de plugins (documentação)',
+              url: 'https://backstage.io/docs/plugins/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'LINUXtips — Backstage na prática (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Backstage Community — demos e exemplos',
+              url: 'https://github.com/backstage/community',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'pe-observabilidade-plataforma',
+          titulo: 'Observabilidade da plataforma',
+          descricao:
+            'Monitorar a saúde da plataforma, DORA metrics, métricas de adoção do IDP, Prometheus, Grafana e SLOs internos.',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'DORA Metrics — documentação e ferramentas (gratuito)',
+              url: 'https://dora.dev/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Prometheus — documentação oficial',
+              url: 'https://prometheus.io/docs/introduction/overview/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Grafana — tutoriais gratuitos',
+              url: 'https://grafana.com/tutorials/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'OpenTelemetry — documentação oficial',
+              url: 'https://opentelemetry.io/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'pe-seguranca',
+          titulo: 'Segurança e compliance de plataforma',
+          descricao:
+            'RBAC, OPA/Gatekeeper, secrets management (Vault), policy as code, supply chain security e scanning de vulnerabilidades.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'HashiCorp Vault — documentação oficial',
+              url: 'https://developer.hashicorp.com/vault/docs',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'HashiCorp Vault — tutoriais gratuitos',
+              url: 'https://developer.hashicorp.com/vault/tutorials',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'OPA Gatekeeper — documentação',
+              url: 'https://open-policy-agent.github.io/gatekeeper/website/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Falco — runtime security para Kubernetes (documentação)',
+              url: 'https://falco.org/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'SLSA — supply chain security framework',
+              url: 'https://slsa.dev/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'pe-multi-tenant',
+          titulo: 'Multi-tenancy e isolamento de times',
+          descricao:
+            'Namespaces, network policies, resource quotas, custo por time (chargeback) e gestão de múltiplos clusters.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'Kubernetes — Network Policies (documentação)',
+              url: 'https://kubernetes.io/docs/concepts/services-networking/network-policies/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'vCluster — clusters virtuais para isolamento (documentação)',
+              url: 'https://www.vcluster.com/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Karpenter — node autoscaling eficiente (documentação)',
+              url: 'https://karpenter.sh/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Kubecost — monitoramento de custos por namespace (plano free)',
+              url: 'https://www.kubecost.com/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+      ],
+      certificacoes: [
+        {
+          nome: 'Certified Kubernetes Administrator (CKA)',
+          provedor: 'CNCF / Linux Foundation',
+          nivel: 'profissional',
+          formato: 'prova',
+          custoUSD: 395,
+          url: 'https://training.linuxfoundation.org/certification/certified-kubernetes-administrator-cka/',
+          etapa: 'ferramentas',
+          observacao: 'Prova prática no terminal. Fundamental para Platform Engineers.',
+        },
+        {
+          nome: 'Certified Kubernetes Application Developer (CKAD)',
+          provedor: 'CNCF / Linux Foundation',
+          nivel: 'associate',
+          formato: 'prova',
+          custoUSD: 395,
+          url: 'https://training.linuxfoundation.org/certification/certified-kubernetes-application-developer-ckad/',
+          etapa: 'ferramentas',
+          observacao: 'Complementar ao CKA, com foco na perspectiva do desenvolvedor no cluster.',
+        },
+        {
+          nome: 'HashiCorp Certified: Vault Associate',
+          provedor: 'HashiCorp',
+          nivel: 'associate',
+          formato: 'prova',
+          custoUSD: 70,
+          url: 'https://www.hashicorp.com/certifications/vault-associate',
+          etapa: 'especializacao',
+          observacao: 'Importante para Platform Engineers responsáveis por secrets management.',
+        },
+        {
+          nome: 'HashiCorp Certified: Terraform Associate',
+          provedor: 'HashiCorp',
+          nivel: 'associate',
+          formato: 'prova',
+          custoUSD: 70,
+          url: 'https://www.hashicorp.com/certifications/terraform-associate',
+          etapa: 'ferramentas',
+        },
+        {
+          nome: 'Prometheus Certified Associate (PCA)',
+          provedor: 'CNCF / Linux Foundation',
+          nivel: 'associate',
+          formato: 'prova',
+          custoUSD: 250,
+          url: 'https://training.linuxfoundation.org/certification/prometheus-certified-associate/',
+          etapa: 'ferramentas',
+        },
+      ],
+    },
+
+    // --- admin-redes ---
+    {
+      slug: 'admin-redes',
+      nome: 'Administrador de Redes',
+      resumo:
+        'Projeta, configura e mantém infraestrutura de rede corporativa (switches, roteadores, firewalls, VPN).',
+      demanda: 'media',
+      faixaSalarialBR: 'R$ 3.500 – R$ 14.000',
+      salarioBR: {
+        junior: 'R$ 3.500 – R$ 5.500',
+        pleno: 'R$ 5.500 – R$ 9.000',
+        senior: 'R$ 9.000 – R$ 14.000',
+        fonte: 'Glassdoor, LinkedIn Salary, pesquisa Techguide 2025',
+        atualizadoEm: '2025-01',
+        observacao:
+          'Cargo mais estável em empresas tradicionais. Especialistas em SD-WAN, cloud networking e segurança podem atingir faixas maiores. Demanda constante em médias e grandes empresas.',
+      },
+      linksVagas: [
+        {
+          plataforma: 'LinkedIn',
+          url: 'https://www.linkedin.com/jobs/search/?keywords=administrador+de+redes&location=Brasil',
+        },
+        {
+          plataforma: 'Gupy',
+          url: 'https://portal.gupy.io/job-search/term=administrador+redes',
+        },
+        {
+          plataforma: 'Programathor',
+          url: 'https://programathor.com.br/jobs-redes',
+        },
+        {
+          plataforma: 'Glassdoor',
+          url: 'https://www.glassdoor.com.br/Vagas/brasil-administrador-de-redes-vagas-SRCH_IL.0,6_IN36_KO7,29.htm',
+        },
+      ],
+      tempoEstimado: {
+        total: '18 a 30 meses',
+        porFase: {
+          iniciante: '6 a 8 meses',
+          intermediario: '6 a 10 meses',
+          avancado: '6 a 12 meses',
+        },
+      },
+      faq: [
+        {
+          pergunta: 'CCNA ainda vale a pena em 2025?',
+          resposta:
+            'Sim. O CCNA é a certificação de entrada mais reconhecida pelo mercado brasileiro para redes. Apesar de surgir novas tecnologias, os fundamentos de roteamento, switching e protocolos que o CCNA cobre continuam relevantes. A versão atual (200-301) inclui automação, SD-WAN e segurança básica.',
+        },
+        {
+          pergunta: 'Qual a diferença entre administrador de redes e engenheiro de redes?',
+          resposta:
+            'Administrador de redes foca em operar e manter a infraestrutura existente (configurar, monitorar, resolver incidentes). Engenheiro de redes projeta e implementa novas arquiteturas e soluções. Na prática, muitas empresas usam os termos de forma intercambiável.',
+        },
+        {
+          pergunta: 'Cloud está substituindo administradores de redes?',
+          resposta:
+            'Não está eliminando, mas transformando o perfil. Admins de redes que aprendem cloud networking (AWS VPC, Azure Virtual Network, SD-WAN) e automação com Python/Ansible têm alta demanda. O perfil que fica obsoleto é o de quem só sabe configurar switches físicos manualmente.',
+        },
+        {
+          pergunta: 'O que é SD-WAN e por que devo aprender?',
+          resposta:
+            'SD-WAN (Software-Defined WAN) é uma abordagem para gerenciar conexões WAN via software, geralmente substituindo links MPLS por múltiplos links com gerenciamento inteligente. Soluções como Cisco Viptela, VMware SD-WAN e Fortinet SD-WAN são demandadas em empresas com filiais distribuídas.',
+        },
+        {
+          pergunta: 'Preciso saber programar para ser admin de redes?',
+          resposta:
+            'Cada vez mais, sim. Automação de redes com Python (usando bibliotecas como Netmiko, NAPALM e Nornir) e Ansible é uma competência diferenciadora. Não precisa ser desenvolvedor, mas scripts básicos para automação de tarefas repetitivas são esperados de profissionais pleno/sênior.',
+        },
+        {
+          pergunta: 'GNS3 ou Packet Tracer para estudar?',
+          resposta:
+            'Para iniciantes e preparação para CCNA, Packet Tracer é mais simples e gratuito. Para estudos mais avançados com imagens reais de IOS e outros fabricantes, GNS3 é melhor. Idealmente, use os dois: Packet Tracer para aprender conceitos e GNS3 para simular ambientes mais próximos da realidade.',
+        },
+        {
+          pergunta: 'Qual a importância do BGP para um administrador de redes?',
+          resposta:
+            'BGP é o protocolo de roteamento da internet. Para empresas com múltiplos links de internet, conexão direta com cloud providers (Direct Connect/ExpressRoute) ou com presença em datacenter, entender BGP é essencial. É conteúdo de CCNP e de ambientes enterprise.',
+        },
+        {
+          pergunta: 'Zero Trust Network Access (ZTNA) é o futuro das redes corporativas?',
+          resposta:
+            'É uma tendência forte. ZTNA substitui a VPN tradicional por acesso baseado em identidade e contexto, sem confiar em nenhum usuário ou dispositivo por padrão. Solução populares: Zscaler, Cloudflare Access, Cisco Duo. Admins de redes que dominam esse modelo têm vantagem competitiva.',
+        },
+      ],
+      roadmap: [
+        {
+          id: 'ar-fundamentos',
+          titulo: 'Fundamentos de redes',
+          descricao:
+            'Modelo OSI/TCP-IP, endereçamento IP, sub-redes (VLSM/CIDR), roteamento, switching e protocolos (DNS, DHCP, HTTP, SMTP).',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Redes de computadores — Curso em Vídeo (YouTube, PT-BR)',
+              url: 'https://www.cursoemvideo.com/curso/redes-de-computadores/',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Bóson Treinamentos — Redes completo (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/playlist?list=PLucm8g_ezqNpGh95n-OdEk06ity7YYfvU',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Computer Networking: A Top-Down Approach — slides e vídeos gratuitos',
+              url: 'https://gaia.cs.umass.edu/kurose_ross/online_lectures.htm',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Professor Messer — CompTIA Network+ (YouTube, gratuito)',
+              url: 'https://www.professormesser.com/network-plus/n10-008/n10-008-video/n10-008-training-course/',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Cisco Networking Academy — Introduction to Networks (gratuito)',
+              url: 'https://www.netacad.com/courses/networking/ccna-introduction-networks',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Subnet Calculator — ferramenta online gratuita',
+              url: 'https://www.subnet-calculator.com/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'ar-linux-basico',
+          titulo: 'Linux para administradores de rede',
+          descricao:
+            'Comandos de rede Linux (ip, ss, netstat, tcpdump, nmap), SSH, syslog, iptables básico e servidores de rede.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'LINUXtips — Linux e redes (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Bóson Treinamentos — Linux para redes (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/playlist?list=PLucm8g_ezqNqkPFCU2rK4BnGCQ_6vCFSh',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'The Linux Command Line — livro gratuito',
+              url: 'https://linuxcommand.org/tlcl.php',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'OverTheWire: Bandit — laboratório Linux (gratuito)',
+              url: 'https://overthewire.org/wargames/bandit/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'ar-wireshark-analise',
+          titulo: 'Análise de tráfego com Wireshark',
+          descricao:
+            'Captura de pacotes, filtros, análise de protocolos, diagnóstico de problemas e troubleshooting de rede.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Wireshark — documentação oficial e guia do usuário',
+              url: 'https://www.wireshark.org/docs/wsug_html_chunked/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Bóson Treinamentos — Wireshark (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/results?search_query=wireshark+boson+treinamentos',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Wireshark — sample captures para praticar',
+              url: 'https://wiki.wireshark.org/SampleCaptures',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Chris Greer — Wireshark tutorials (YouTube)',
+              url: 'https://www.youtube.com/@ChrisGreer',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'ar-cisco',
+          titulo: 'Equipamentos Cisco e protocolos avançados',
+          descricao:
+            'Cisco IOS, VLANs, STP, EtherChannel, OSPF, EIGRP, BGP básico, NAT, VPN (IPSec/SSL) e wireless.',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Cisco Networking Academy — cursos CCNA gratuitos',
+              url: 'https://www.netacad.com/',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Packet Tracer — simulador Cisco gratuito',
+              url: 'https://www.netacad.com/cisco-packet-tracer',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Bóson Treinamentos — CCNA completo (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/results?search_query=ccna+boson+treinamentos',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'GNS3 — emulador de redes open-source gratuito',
+              url: 'https://www.gns3.com/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Cisco Learning Network — recursos gratuitos CCNA',
+              url: 'https://learningnetwork.cisco.com/s/ccna',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'ar-monitoramento',
+          titulo: 'Monitoramento de redes',
+          descricao:
+            'SNMP, Zabbix, Grafana, PRTG, syslog centralizado, NMS e alertas proativos de infraestrutura.',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Zabbix — documentação oficial e tutoriais',
+              url: 'https://www.zabbix.com/documentation/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Zabbix — curso introdutório (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/results?search_query=zabbix+portugues+iniciante',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Grafana — tutoriais gratuitos',
+              url: 'https://grafana.com/tutorials/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'SNMP — guia completo (PT-BR)',
+              url: 'https://www.vivaolinux.com.br/artigo/Introducao-ao-SNMP',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'ar-automacao-redes',
+          titulo: 'Automação de redes com Python',
+          descricao:
+            'Netmiko, NAPALM, Nornir e Ansible para automação de configurações, auditorias e provisionamento.',
+          etapa: 'ferramentas',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'Network Programmability and Automation — livro (pago, referência)',
+              url: 'https://www.oreilly.com/library/view/network-programmability-and/9781491931240/',
+              tipo: 'livro',
+              gratuito: false,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Netmiko — documentação e exemplos (GitHub)',
+              url: 'https://github.com/ktbyers/netmiko',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Ansible for Network Automation — documentação Red Hat',
+              url: 'https://docs.ansible.com/ansible/latest/network/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'David Bombal — Network Automation com Python (YouTube)',
+              url: 'https://www.youtube.com/@davidbombal',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Automate the Boring Stuff with Python — livro gratuito',
+              url: 'https://automatetheboringstuff.com/',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'ar-seguranca-rede',
+          titulo: 'Segurança de redes',
+          descricao:
+            'Firewalls (iptables, pfSense, Fortinet), IDS/IPS (Snort, Suricata), zero-trust networking e VPN empresarial.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'pfSense — documentação oficial gratuita',
+              url: 'https://docs.netgate.com/pfsense/en/latest/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'iptables — guia completo (PT-BR)',
+              url: 'https://www.vivaolinux.com.br/artigo/Introducao-ao-iptables',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'TryHackMe — Networking rooms (gratuito)',
+              url: 'https://tryhackme.com/module/networking-fundamentals',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Suricata — IDS/IPS open-source (documentação)',
+              url: 'https://docs.suricata.io/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Cloudflare Zero Trust — documentação e plano gratuito',
+              url: 'https://developers.cloudflare.com/cloudflare-one/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'ar-cloud-networking',
+          titulo: 'Cloud networking e SD-WAN',
+          descricao:
+            'AWS VPC, Azure Virtual Network, cloud connectivity (Direct Connect/ExpressRoute), SD-WAN e redes híbridas.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'AWS VPC — documentação e melhores práticas (PT-BR)',
+              url: 'https://docs.aws.amazon.com/pt_br/vpc/latest/userguide/what-is-amazon-vpc.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Azure Networking — documentação PT-BR',
+              url: 'https://learn.microsoft.com/pt-br/azure/networking/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'LINUXtips — Cloud Networking (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Cisco SD-WAN — documentação e recursos (gratuito)',
+              url: 'https://www.cisco.com/c/en/us/solutions/enterprise-networks/sd-wan/index.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+      ],
+      certificacoes: [
+        {
+          nome: 'CompTIA Network+',
+          provedor: 'CompTIA',
+          nivel: 'iniciante',
+          formato: 'prova',
+          custoUSD: 338,
+          url: 'https://www.comptia.org/certifications/network',
+          etapa: 'fundamentos',
+          observacao: 'Certificação vendor-neutral, ideal como primeiro passo antes do CCNA.',
+        },
+        {
+          nome: 'Cisco CCNA (200-301)',
+          provedor: 'Cisco',
+          nivel: 'associate',
+          formato: 'prova',
+          custoUSD: 330,
+          url: 'https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccna/index.html',
+          etapa: 'ferramentas',
+          observacao: 'Certificação mais reconhecida pelo mercado brasileiro para admins de redes.',
+        },
+        {
+          nome: 'Cisco CCNP Enterprise',
+          provedor: 'Cisco',
+          nivel: 'profissional',
+          formato: 'prova',
+          custoUSD: 400,
+          url: 'https://www.cisco.com/site/us/en/learn/training-certifications/certifications/enterprise/ccnp-enterprise/index.html',
+          etapa: 'especializacao',
+          observacao: 'Passo natural após CCNA para quem quer avançar na carreira.',
+        },
+        {
+          nome: 'CompTIA Security+',
+          provedor: 'CompTIA',
+          nivel: 'associate',
+          formato: 'prova',
+          custoUSD: 392,
+          url: 'https://www.comptia.org/certifications/security',
+          etapa: 'especializacao',
+          observacao: 'Recomendada para admins de redes com foco em segurança.',
+        },
+      ],
+    },
+
+    // --- sysadmin ---
+    {
+      slug: 'sysadmin',
+      nome: 'SysAdmin (Administrador de sistemas)',
+      resumo:
+        'Administra servidores Linux/Windows, serviços de TI corporativa e automação de tarefas operacionais. Responsável pela disponibilidade, segurança e performance da infraestrutura on-premise e híbrida que sustenta o negócio.',
+      demanda: 'media',
+      faixaSalarialBR: 'R$ 3.000 – R$ 14.000',
+      salarioBR: {
+        junior: 'R$ 3.000 – R$ 5.500',
+        pleno: 'R$ 5.500 – R$ 9.000',
+        senior: 'R$ 9.000 – R$ 14.000',
+        fonte: 'Glassdoor BR, Gupy e pesquisa salarial Robert Half 2025',
+        atualizadoEm: '2025-06',
+        observacao:
+          'Salários variam consideravelmente por porte da empresa e localidade. Profissionais com RHCSA/LPIC-2 e experiência em cloud híbrida atingem a faixa superior. Em grandes empresas de TI ou fintechs de SP/RJ os tetos podem ultrapassar R$ 16.000.',
+      },
+      tempoEstimado: {
+        total: '18 a 30 meses',
+        porFase: {
+          iniciante: '6 a 9 meses',
+          intermediario: '6 a 9 meses',
+          avancado: '6 a 12 meses',
+        },
+      },
+      linksVagas: [
+        {
+          plataforma: 'LinkedIn',
+          url: 'https://www.linkedin.com/jobs/search/?keywords=sysadmin%20linux&location=Brasil',
+        },
+        {
+          plataforma: 'Gupy',
+          url: 'https://portal.gupy.io/job-search/term=sysadmin%20linux',
+        },
+        {
+          plataforma: 'Programathor',
+          url: 'https://programathor.com.br/jobs-sysadmin',
+        },
+        {
+          plataforma: 'Glassdoor',
+          url: 'https://www.glassdoor.com.br/Vaga/brazil-sysadmin-linux-vagas-SRCH_IL.0,6_IN36_KO7,21.htm',
+        },
+      ],
+      faq: [
+        {
+          pergunta: 'O que faz um SysAdmin no dia a dia?',
+          resposta:
+            'Um SysAdmin gerencia servidores físicos e virtuais, monitora a saúde dos sistemas (CPU, memória, disco, rede), administra usuários e permissões, aplica patches de segurança, configura e mantém serviços como DNS, DHCP, NFS, Samba e e-mail corporativo, e automatiza tarefas repetitivas com scripts e ferramentas como Ansible.',
+        },
+        {
+          pergunta: 'Preciso saber programar para ser SysAdmin?',
+          resposta:
+            'Não é obrigatório dominar uma linguagem completa, mas saber escrever shell scripts (bash) é essencial. Conhecimentos básicos de Python são um grande diferencial para automatizar tarefas mais complexas. Com o tempo, automação com Ansible ou Puppet também se torna imprescindível em ambientes corporativos.',
+        },
+        {
+          pergunta: 'Linux ou Windows: qual aprender primeiro?',
+          resposta:
+            'Linux é a base mais importante para um SysAdmin moderno — a grande maioria dos servidores de produção roda alguma distribuição Linux (Ubuntu, RHEL/CentOS, Debian). Comece por Linux e, depois de ganhar fluência, adicione Windows Server e Active Directory ao seu repertório, pois muitas empresas ainda mantêm ambientes híbridos.',
+        },
+        {
+          pergunta: 'Qual certificação devo tirar primeiro?',
+          resposta:
+            'Para quem está começando, a LPIC-1 (Linux Professional Institute) é a mais acessível e reconhecida no Brasil, com todo o material de estudo oficial disponível gratuitamente em português. A CompTIA Linux+ também é uma boa opção. Após ganhar experiência prática, a RHCSA (Red Hat) é a certificação mais valorizada pelo mercado corporativo.',
+        },
+        {
+          pergunta: 'SysAdmin tem futuro com a adoção de cloud?',
+          resposta:
+            'Sim, mas o perfil evoluiu. A demanda por administradores de servidores físicos puro diminuiu, mas cresceu a necessidade de profissionais que entendem cloud híbrida, automação e containers. Um SysAdmin que domina Linux, Ansible, noções de Kubernetes e serviços de cloud (AWS, Azure) tem excelentes perspectivas de migrar para papéis como Cloud Engineer ou DevOps.',
+        },
+        {
+          pergunta: 'Qual distribuição Linux devo aprender?',
+          resposta:
+            'Para o mercado corporativo brasileiro, Ubuntu Server e Red Hat Enterprise Linux (RHEL) / CentOS Stream são as mais comuns. Para estudo em casa, Ubuntu Server ou Debian são ótimas escolhas por sua ampla documentação em português. Quem visa a certificação RHCSA deve praticar em RHEL ou Rocky Linux.',
+        },
+        {
+          pergunta: 'Como montar um laboratório para praticar sem gastar dinheiro?',
+          resposta:
+            'Use VirtualBox ou KVM/QEMU para criar máquinas virtuais no próprio computador. Plataformas como Killercoda e Linux Journey oferecem ambientes Linux interativos no browser gratuitamente. O jogo educativo OverTheWire: Bandit treina habilidades de linha de comando de forma gamificada. Para redes e serviços, suba um ambiente com Vagrant ou Docker Compose.',
+        },
+        {
+          pergunta: 'Quais são as habilidades mais valorizadas em 2025?',
+          resposta:
+            'Automação com Ansible, monitoramento com Prometheus e Grafana, fundamentos de containers (Docker) e Kubernetes, gerenciamento de identidade (Active Directory / LDAP), hardening de servidores (SELinux, CIS Benchmarks), backup e recuperação de desastres, e noções de cloud híbrida com AWS ou Azure. Soft skills como documentação e comunicação com times de negócio também são muito valorizadas.',
+        },
+      ],
+      roadmap: [
+        // ─── FUNDAMENTOS ───────────────────────────────────────────────────────────
+        {
+          id: 'sa-linux-fundamentos',
+          titulo: 'Linux: sistema de arquivos e linha de comando',
+          descricao:
+            'Hierarquia de diretórios (FHS), navegação, permissões (chmod/chown), links, redirecionamento, pipes, variáveis de ambiente e gerenciadores de pacotes (apt, dnf/yum).',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'LPIC-1 Exam 101 — material oficial LPI em português (gratuito)',
+              url: 'https://learning.lpi.org/pt/learning-materials/101-500/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Linux Journey — guia interativo e gratuito',
+              url: 'https://linuxjourney.com/',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'LINUXtips — canal YouTube com conteúdo SysAdmin em PT-BR',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Bóson Treinamentos — Curso de Linux completo (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/playlist?list=PLucm8g_ezqNqkPFCU2rK4BnGCQ_6vCFSh',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'The Linux Command Line — livro gratuito online (William Shotts)',
+              url: 'https://linuxcommand.org/tlcl.php',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'OverTheWire: Bandit — laboratório Linux gamificado',
+              url: 'https://overthewire.org/wargames/bandit/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Viva o Linux — artigos e tutoriais em português',
+              url: 'https://www.vivaolinux.com.br/linux/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'sa-processos-servicos',
+          titulo: 'Processos, serviços e systemd',
+          descricao:
+            'Gerenciamento de processos (ps, top, htop, kill, nice), systemd units, journalctl, cron/anacron, runlevels e gerenciamento de serviços.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'LPIC-1 Exam 102 — material oficial LPI em português (gratuito)',
+              url: 'https://learning.lpi.org/pt/learning-materials/102-500/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'systemd — documentação oficial (freedesktop.org)',
+              url: 'https://www.freedesktop.org/software/systemd/man/systemd.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Red Hat — Guia de systemd para iniciantes',
+              url: 'https://www.redhat.com/sysadmin/getting-started-systemd',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Killercoda — labs de Linux interativos no browser',
+              url: 'https://killercoda.com/learn',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Diolinux — Tutoriais de administração Linux (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@Diolinux',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'sa-usuarios-seguranca',
+          titulo: 'Usuários, grupos e controle de acesso',
+          descricao:
+            'Criação e gerenciamento de usuários/grupos, sudo, PAM, ACLs, SELinux/AppArmor, políticas de senha e autenticação SSH com chaves.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Red Hat — Gerenciamento de usuários no Linux',
+              url: 'https://www.redhat.com/sysadmin/linux-user-account-management',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'SELinux — guia introdutório Red Hat',
+              url: 'https://www.redhat.com/en/topics/linux/what-is-selinux',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'SSH Academy — guia completo de SSH e chaves (gratuito)',
+              url: 'https://www.ssh.com/academy/ssh',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Bóson Treinamentos — Usuários e permissões no Linux (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@BosonTreinamentos',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Linux — controle de acesso com ACL (Viva o Linux, PT-BR)',
+              url: 'https://www.vivaolinux.com.br/artigo/Controle-de-Acesso-com-ACL',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'sa-redes-basico',
+          titulo: 'Redes para SysAdmins',
+          descricao:
+            'Endereçamento IP e sub-redes, roteamento básico, DNS, DHCP, ferramentas de diagnóstico (ping, traceroute, ss, netstat, tcpdump) e configuração de interfaces de rede.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Curso em Vídeo — Redes de Computadores (YouTube, PT-BR)',
+              url: 'https://www.cursoemvideo.com/curso/redes-de-computadores/',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Red Hat — Introdução a redes no Linux',
+              url: 'https://www.redhat.com/sysadmin/beginners-guide-network-troubleshooting-linux',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Wireshark — documentação e tutoriais gratuitos',
+              url: 'https://www.wireshark.org/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Bóson Treinamentos — DNS e DHCP no Linux (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@BosonTreinamentos',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'iproute2 — guia de comandos de rede modernos',
+              url: 'https://baturin.org/docs/iproute2/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'TryHackMe — Linux Networking rooms (gratuito)',
+              url: 'https://tryhackme.com/module/networking-fundamentals',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'sa-shell-scripting',
+          titulo: 'Shell scripting com Bash',
+          descricao:
+            'Variáveis, estruturas de controle (if/for/while/case), funções, tratamento de erros, manipulação de texto (sed, awk, grep) e scripts para automação de rotinas.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Bash Guide for Beginners — guia gratuito (EN)',
+              url: 'https://tldp.org/LDP/Bash-Beginners-Guide/html/',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Shell Scripting Tutorial — shebang.net (gratuito)',
+              url: 'https://www.shellscript.sh/',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Dicas de Shell Script — Viva o Linux (PT-BR)',
+              url: 'https://www.vivaolinux.com.br/shell-script/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Bóson Treinamentos — Shell Script do zero (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/playlist?list=PLucm8g_ezqNoZ4zxR4n5rFsFzHVBHv3mu',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Explainshell — entenda cada parte de um comando Linux',
+              url: 'https://explainshell.com/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Advanced Bash-Scripting Guide — guia avançado gratuito',
+              url: 'https://tldp.org/LDP/abs/html/',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'sa-armazenamento',
+          titulo: 'Armazenamento e sistemas de arquivos',
+          descricao:
+            'Particionamento (fdisk, parted), LVM, sistemas de arquivos (ext4, xfs, btrfs), montagem, quotas, RAID de software e backup com rsync/tar.',
+          etapa: 'fundamentos',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'LPIC-1 — Módulo de armazenamento (material oficial gratuito, PT-BR)',
+              url: 'https://learning.lpi.org/pt/learning-materials/101-500/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Red Hat — Gerenciamento de LVM no Linux',
+              url: 'https://www.redhat.com/sysadmin/lvm-vs-partitioning',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Bóson Treinamentos — LVM e particionamento Linux (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@BosonTreinamentos',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Guia de backup com rsync — Linux Documentation Project',
+              url: 'https://tldp.org/HOWTO/Backup-With-rsync.html',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Arch Wiki — LVM (referência técnica completa)',
+              url: 'https://wiki.archlinux.org/title/LVM',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        // ─── FERRAMENTAS ───────────────────────────────────────────────────────────
+        {
+          id: 'sa-automacao-ansible',
+          titulo: 'Automação com Ansible',
+          descricao:
+            'Inventário, playbooks, roles, variáveis, templates Jinja2, handlers, tags e Ansible Vault para gerenciamento de configuração sem agente.',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Ansible — documentação oficial (getting started)',
+              url: 'https://docs.ansible.com/ansible/latest/getting_started/index.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Red Hat — tutoriais gratuitos de Ansible',
+              url: 'https://www.redhat.com/en/topics/automation/learning-ansible-tutorial',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'LINUXtips — Ansible do zero ao avançado (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/results?search_query=ansible+linuxtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Killercoda — Ansible labs interativos no browser',
+              url: 'https://killercoda.com/ansible',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Ansible Galaxy — repositório público de roles reutilizáveis',
+              url: 'https://galaxy.ansible.com/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Ansible for DevOps — livro de Jeff Geerling (versão online paga, amostras gratuitas)',
+              url: 'https://www.ansiblefordevops.com/',
+              tipo: 'livro',
+              gratuito: false,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'sa-monitoramento',
+          titulo: 'Monitoramento e observabilidade',
+          descricao:
+            'Zabbix ou Nagios para monitoramento clássico; Prometheus + Grafana para métricas modernas; ELK Stack (Elasticsearch, Logstash, Kibana) para centralização de logs.',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Zabbix — documentação oficial com tutoriais gratuitos',
+              url: 'https://www.zabbix.com/documentation/current/pt/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Prometheus — getting started oficial',
+              url: 'https://prometheus.io/docs/prometheus/latest/getting_started/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Grafana — tutoriais gratuitos oficiais',
+              url: 'https://grafana.com/tutorials/',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Grafana Play — ambiente de demonstração gratuito',
+              url: 'https://play.grafana.org/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'LINUXtips — Zabbix e monitoramento (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/results?search_query=zabbix+portugues+linuxtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Elastic — guia de início com Elasticsearch (gratuito)',
+              url: 'https://www.elastic.co/guide/en/elasticsearch/reference/current/getting-started.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'sa-virtualizacao',
+          titulo: 'Virtualização e containers',
+          descricao:
+            'KVM/QEMU, VirtualBox, Vagrant para ambientes de lab; Docker para containerização de serviços; noções de Proxmox VE para ambientes corporativos.',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Proxmox VE — documentação oficial gratuita',
+              url: 'https://pve.proxmox.com/pve-docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Red Hat — Introdução ao KVM e virtualização no Linux',
+              url: 'https://www.redhat.com/en/topics/virtualization/what-is-kvm',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Docker — documentação oficial de introdução',
+              url: 'https://docs.docker.com/get-started/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'LINUXtips — Docker e virtualização (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@LINUXtips',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Play with Docker — laboratório online gratuito',
+              url: 'https://labs.play-with-docker.com/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'sa-servicos-rede',
+          titulo: 'Serviços de rede corporativa',
+          descricao:
+            'Configuração de servidores DNS (BIND, Unbound), DHCP (ISC DHCP), NFS, Samba (compartilhamento de arquivos Windows/Linux), FTP/SFTP e servidor de e-mail básico (Postfix).',
+          etapa: 'ferramentas',
+          obrigatorio: true,
+          recursos: [
+            {
+              titulo: 'Samba — documentação oficial gratuita',
+              url: 'https://www.samba.org/samba/docs/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Bóson Treinamentos — DNS, DHCP e Samba no Linux (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@BosonTreinamentos',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Ubuntu Server Guide — guia oficial de serviços de rede (EN)',
+              url: 'https://documentation.ubuntu.com/server/en/latest/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Postfix — documentação oficial',
+              url: 'https://www.postfix.org/documentation.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Viva o Linux — tutoriais de serviços de rede no Linux (PT-BR)',
+              url: 'https://www.vivaolinux.com.br/artigos/pesquisar/samba-dns-dhcp',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'sa-seguranca-servidores',
+          titulo: 'Hardening e segurança de servidores',
+          descricao:
+            'CIS Benchmarks, firewall com iptables/nftables/firewalld, fail2ban, auditoria com auditd, atualizações de segurança, gestão de vulnerabilidades e LGPD aplicada à TI.',
+          etapa: 'ferramentas',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'CIS Benchmarks — guias gratuitos de hardening (requer cadastro)',
+              url: 'https://www.cisecurity.org/cis-benchmarks/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Red Hat — Hardening de sistemas Linux (guia gratuito)',
+              url: 'https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/security_hardening/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'iptables — guia completo (Viva o Linux, PT-BR)',
+              url: 'https://www.vivaolinux.com.br/artigo/Introducao-ao-iptables',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'TryHackMe — Linux Security rooms (gratuito)',
+              url: 'https://tryhackme.com/module/linux-fundamentals',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Lynis — ferramenta de auditoria de segurança open-source',
+              url: 'https://cisofy.com/documentation/lynis/',
+              tipo: 'pratica',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        // ─── ESPECIALIZAÇÃO ────────────────────────────────────────────────────────
+        {
+          id: 'sa-cloud-hibrido',
+          titulo: 'Cloud híbrida e Active Directory',
+          descricao:
+            'Integração on-premise com cloud: Active Directory, Azure AD (Entra ID), Office 365, Azure Arc para gerenciamento de servidores locais na cloud e estratégias de migração.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'Microsoft Learn — Azure para administradores de TI (PT-BR, gratuito)',
+              url: 'https://learn.microsoft.com/pt-br/training/roles/administrator',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Microsoft Learn — Active Directory Domain Services (PT-BR)',
+              url: 'https://learn.microsoft.com/pt-br/windows-server/identity/ad-ds/get-started/virtual-dc/active-directory-domain-services-overview',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Azure Hybrid — guia de migração e adoção de cloud (PT-BR)',
+              url: 'https://learn.microsoft.com/pt-br/azure/cloud-adoption-framework/migrate/',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Azure Arc — documentação gratuita',
+              url: 'https://learn.microsoft.com/pt-br/azure/azure-arc/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Bóson Treinamentos — Windows Server e AD (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@BosonTreinamentos',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+          ],
+        },
+        {
+          id: 'sa-backup-dr',
+          titulo: 'Backup, alta disponibilidade e recuperação de desastres',
+          descricao:
+            'Estratégias de backup (3-2-1), ferramentas (Bacula, Amanda, Duplicati, Restic), replicação de dados, failover com Pacemaker/Corosync, balanceamento de carga com HAProxy e planos de DR.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'Restic — documentação oficial de backup gratuito',
+              url: 'https://restic.readthedocs.io/en/stable/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'HAProxy — documentação oficial gratuita',
+              url: 'https://www.haproxy.org/#docs',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Red Hat — Alta disponibilidade com Pacemaker',
+              url: 'https://access.redhat.com/documentation/en-us/red_hat_enterprise_linux/9/html/configuring_and_managing_high_availability_clusters/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Regra de backup 3-2-1 — artigo explicativo (PT-BR)',
+              url: 'https://www.vivaolinux.com.br/artigo/Estrategia-de-backup-321',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Bacula — documentação oficial gratuita',
+              url: 'https://www.bacula.org/documentation/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'sa-devops-transicao',
+          titulo: 'Transição para DevOps e Cloud Engineer',
+          descricao:
+            'Kubernetes básico, Terraform para IaC, pipelines CI/CD (GitHub Actions), GitOps e fundamentos de AWS/Azure para SysAdmins que desejam evoluir para papéis de cloud ou DevOps.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'HashiCorp Learn — Terraform tutoriais gratuitos',
+              url: 'https://developer.hashicorp.com/terraform/tutorials',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Kubernetes — documentação oficial PT-BR',
+              url: 'https://kubernetes.io/pt-br/docs/home/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'AWS Cloud Practitioner Essentials — curso gratuito oficial',
+              url: 'https://explore.skillbuilder.aws/learn/course/134/aws-cloud-practitioner-essentials',
+              tipo: 'curso',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'GitHub Actions — documentação oficial PT-BR',
+              url: 'https://docs.github.com/pt/actions',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Full Cycle — DevOps para SysAdmins (YouTube, PT-BR)',
+              url: 'https://www.youtube.com/@FullCycle',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'roadmap.sh — DevOps roadmap visual interativo',
+              url: 'https://roadmap.sh/devops',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+        {
+          id: 'sa-python-automacao',
+          titulo: 'Python para automação de infraestrutura',
+          descricao:
+            'Python para SysAdmins: manipulação de arquivos, chamadas de API REST, automação de tarefas com os módulos os, subprocess, paramiko, boto3 (AWS) e fabric.',
+          etapa: 'especializacao',
+          obrigatorio: false,
+          recursos: [
+            {
+              titulo: 'Automate the Boring Stuff with Python — livro gratuito online',
+              url: 'https://automatetheboringstuff.com/',
+              tipo: 'livro',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Python para SysAdmins — playlist YouTube PT-BR',
+              url: 'https://www.youtube.com/results?search_query=python+sysadmin+portugues',
+              tipo: 'video',
+              gratuito: true,
+              idioma: 'pt-BR',
+            },
+            {
+              titulo: 'Paramiko — documentação oficial (SSH com Python)',
+              url: 'https://www.paramiko.org/',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Boto3 — documentação oficial AWS SDK para Python',
+              url: 'https://boto3.amazonaws.com/v1/documentation/api/latest/index.html',
+              tipo: 'doc',
+              gratuito: true,
+              idioma: 'en',
+            },
+            {
+              titulo: 'Red Hat — Python para automatizar tarefas de sysadmin',
+              url: 'https://www.redhat.com/sysadmin/python-scripts-sysadmins',
+              tipo: 'artigo',
+              gratuito: true,
+              idioma: 'en',
+            },
+          ],
+        },
+      ],
+      certificacoes: [
+        {
+          nome: 'LPIC-1 (Linux Administrator)',
+          provedor: 'Linux Professional Institute',
+          nivel: 'associate',
+          formato: 'prova',
+          custoUSD: 200,
+          url: 'https://www.lpi.org/our-certifications/lpic-1-overview/',
+          etapa: 'fundamentos',
+        },
+        {
+          nome: 'LPIC-2 (Linux Engineer)',
+          provedor: 'Linux Professional Institute',
+          nivel: 'profissional',
+          formato: 'prova',
+          custoUSD: 200,
+          url: 'https://www.lpi.org/our-certifications/lpic-2-overview/',
+          etapa: 'especializacao',
+        },
+        {
+          nome: 'CompTIA Linux+',
+          provedor: 'CompTIA',
+          nivel: 'associate',
+          formato: 'prova',
+          custoUSD: 338,
+          url: 'https://www.comptia.org/certifications/linux',
+          etapa: 'fundamentos',
+        },
+        {
+          nome: 'Red Hat Certified System Administrator (RHCSA)',
+          provedor: 'Red Hat',
+          nivel: 'associate',
+          formato: 'prova',
+          custoUSD: 400,
+          url: 'https://www.redhat.com/en/services/certification/rhcsa',
+          etapa: 'ferramentas',
+        },
+        {
+          nome: 'Red Hat Certified Engineer (RHCE)',
+          provedor: 'Red Hat',
+          nivel: 'profissional',
+          formato: 'prova',
+          custoUSD: 400,
+          url: 'https://www.redhat.com/en/services/certification/rhce',
+          etapa: 'especializacao',
+        },
+      ],
+    },
+
+  ],
+};
